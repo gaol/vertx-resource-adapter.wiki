@@ -60,6 +60,8 @@ This archive will be deployed to WildFly.
   
 1. Open your web browser, visit http://127.0.0.1:8090, Click the **'Connect'** button to register a handler on the sockjs address
 
+1. Fills some text in **Message** filed, like: 'hello, sockjs server, I am the client', then click **Send to SockJS** button.
+
 1. Starts the WildFly application server using the **standalone-full.xml** configuration to enable MDB feature
 
   > [lgao@localhost wildfly-8.0.0.CR1]$ bin/standalone.sh -c standalone-full.xml
