@@ -1,4 +1,6 @@
 Vert.x is a lightweight application platform for JVM, WildFly is the most popular JavaEE application server, so how they can talk to each other? The answer is the JCA resource adapter. In this document, I will show an example on how to use the Vertx JCA resource adapter to set up a bridge for Vert.x and WildFly to make them understand each other.
+
+## Example Overview
  
   The following diagram shows the structure of the example:![Vertx JCA resource adapter examples](https://raw2.github.com/gaol/vertx-resource-adapter/master/examples/web/src/main/resources/web/vertx-examples.png)
 
@@ -6,7 +8,9 @@ Vert.x is a lightweight application platform for JVM, WildFly is the most popula
 
   > NOTE: The example was done using vertx-resource-adapter version: 1.0.2.
 
-  To build all the example files, what you need to do is the following:
+## How to build the example files?
+
+  To build all the example files, what you need to do are the following:
 
 > [lgao@localhost sources]$ git clone https://github.com/gaol/vertx-resource-adapter
 
@@ -46,7 +50,9 @@ This is a simple JavaEE web application, which is used to send messages to arbit
 
 This archive will be deployed to WildFly.
 
-  When all needed files are built, following the steps below to run it:
+## How to run the example?
+
+  When all needed files are built, follows the steps below to run it:
 
 1. Vert.x platform runs the module: 'web-1.0.2.jar' in cluster mode:
 
