@@ -56,7 +56,7 @@ This archive will be deployed to WildFly.
 
 1. Vert.x platform runs the module: 'web-1.0.2.jar' in cluster mode:
 
-  > [lgao@localhost vertx-resource-adapter]$ vertx runzip examples/web/build/libs/web-1.0.2.jar -cluster -cluster-host 127.0.0.1
+  > [lgao@localhost vertx-resource-adapter]$ vertx runzip examples/web/build/libs/web-1.0.2.jar -cluster
   
 1. Open your web browser, visit http://127.0.0.1:8090, Click the **'Connect'** button to register a handler on the sockjs address
 
@@ -68,15 +68,15 @@ This archive will be deployed to WildFly.
 
 1. Deploy the vertx-resource-adapter-1.0.2.rar
 
-  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --command="deploy ~/sources/vertx-resource-adapter/ra/build/libs/vertx-resource-adapter-1.0.2.rar"
+  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --connect --command="deploy ~/sources/vertx-resource-adapter/ra/build/libs/vertx-resource-adapter-1.0.2.rar"
 
 1. Check _~/sources/vertx-resource-adapter/build/etc/wildfly-ra-sample.cli_ file to see what needs to be updated, then activate the resource adapter:
 
-  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --file=~/sources/vertx-resource-adapter/build/etc/wildfly-ra-sample.cli
+  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --connect --file=/home/lgao/sources/vertx-resource-adapter/build/etc/wildfly-ra-sample.cli
 
 1. Deploy the jsp-1.0.2.war archive:
 
-  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --command="deploy ~/sources/vertx-resource-adapter/examples/jsp/build/libs/jsp-1.0.2.war"
+  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --connect --command="deploy ~/sources/vertx-resource-adapter/examples/jsp/build/libs/jsp-1.0.2.war"
 
 1. Open another web browser window, and visit: http://127.0.0.1:8080/jsp-1.0.2/, fills string: **sockjs-address** to the **Address** field, and some text in the **Message** filed, like: 'hello, socjks, this is JSP.', then click **Send** button
 
@@ -84,7 +84,7 @@ This archive will be deployed to WildFly.
 
 1. Deploy the mdb-1.0.2.jar archive:
 
-  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --command="deploy ~/sources/vertx-resource-adapter/examples/mdb/build/libs/mdb-1.0.2.jar"
+  > [lgao@localhost wildfly-8.0.0.CR1]$ bin/jboss-cli.sh --connect --command="deploy ~/sources/vertx-resource-adapter/examples/mdb/build/libs/mdb-1.0.2.jar"
 
 1. In the second web browser window, fills string: **inbound-address** to the **Address** field, and some text in the **Message** filed, like: 'hello, MDB, this is JSP.', then click **Send** button
 
