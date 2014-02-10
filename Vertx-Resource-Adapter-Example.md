@@ -89,3 +89,13 @@ This archive will be deployed to WildFly.
 1. In the second web browser window, fills string: **inbound-address** to the **Address** field, and some text in the **Message** filed, like: 'hello, MDB, this is JSP.', then click **Send** button
 
 1. In the first web browser window, fills some text in the **Message** filed, like: 'hello, MDB, this is SockJS Client', then click **Send To MDB** button.
+
+## Where the example source are?
+
+All sources of this example are located at the examples folder of [vertx-resource-adapter](https://github.com/gaol/vertx-resource-adapter/tree/master/examples) source tree.
+
+The main files of the example are:
+
+* https://github.com/gaol/vertx-resource-adapter/tree/master/examples/web/src/main/javarg/vertx/java/resourceadapter/examples/web/ExampleWebServer.java
+* https://github.com/gaol/vertx-resource-adapter/tree/master/examples/mdb/src/main/java/org/vertx/java/ra/examples/mdb/VertxMonitor.java 
+* https://github.com/gaol/vertx-resource-adapter/tree/master/examples/jsp/src/main/webapp/send.jsp
