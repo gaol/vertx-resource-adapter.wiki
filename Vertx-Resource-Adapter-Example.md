@@ -96,6 +96,6 @@ All sources of this example are located at the examples folder of [vertx-resourc
 
 The main files of the example are:
 
-* https://github.com/gaol/vertx-resource-adapter/tree/master/examples/web/src/main/javarg/vertx/java/resourceadapter/examples/web/ExampleWebServer.java
+* https://github.com/gaol/vertx-resource-adapter/blob/master/examples/web/src/main/java/org/vertx/java/resourceadapter/examples/web/ExampleWebServer.java
 * https://github.com/gaol/vertx-resource-adapter/tree/master/examples/mdb/src/main/java/org/vertx/java/ra/examples/mdb/VertxMonitor.java 
 * https://github.com/gaol/vertx-resource-adapter/tree/master/examples/jsp/src/main/webapp/send.jsp
