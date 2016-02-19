@@ -2,7 +2,7 @@ Vert.x is a lightweight application platform for JVM, WildFly is the most popula
 
 ## Example Overview
  
-  The following diagram shows the structure of the example:![Vertx JCA resource adapter examples](https://raw2.github.com/gaol/vertx-resource-adapter/master/examples/web/src/main/resources/web/vertx-examples.png)
+  The following diagram shows the structure of the example:![Vertx JCA resource adapter examples](https://raw.githubusercontent.com/gaol/vertx-resource-adapter/master/examples/web/src/main/resources/web/vertx-examples.png)
 
   The whole story is both Vert.x platform and the embedded Vert.x platform within the JCA resource adapter for WildFly start in cluster mode, and use the same cluster configuration to join in the same cluster, then applications can talk to each other by sending/receiving messages via the distributed event bus provided by Vert.x.
 
